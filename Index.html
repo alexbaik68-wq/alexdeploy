@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xyrio Cloud Pro</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins, sans-serif;
+}
+
+body{
+background: linear-gradient(135deg,#2563eb,#60a5fa);
+color:white;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.container{
+width:100%;
+max-width:520px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter: blur(20px);
+border-radius:28px;
+padding:28px;
+margin-bottom:22px;
+box-shadow:0 10px 40px rgba(0,0,0,0.2);
+animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+from{opacity:0; transform:translateY(30px)}
+to{opacity:1; transform:translateY(0)}
+}
+
+.logo{
+text-align:center;
+margin-bottom:20px;
+}
+
+.logo-icon{
+font-size:42px;
+background:rgba(255,255,255,0.15);
+display:inline-block;
+padding:14px 18px;
+border-radius:20px;
+}
+
+h1{
+font-size:28px;
+margin-top:15px;
+font-weight:700;
+}
+
+.subtitle{
+opacity:.85;
+margin-top:6px;
+font-size:14px;
+}
+
+.section-title{
+font-weight:600;
+margin-bottom:18px;
+font-size:18px;
+}
+
+input{
+width:100%;
+padding:14px;
+border-radius:14px;
+border:none;
+outline:none;
+margin-bottom:15px;
+background:rgba(255,255,255,0.15);
+color:white;
+}
+
+input::placeholder{
+color:#e5e7eb;
+}
+
+.upload{
+border:2px dashed rgba(255,255,255,0.3);
+border-radius:16px;
+padding:25px;
+text-align:center;
+margin-bottom:18px;
+transition:.3s;
+}
+
+.upload:hover{
+background:rgba(255,255,255,0.07);
+}
+
+button{
+width:100%;
+padding:15px;
+border:none;
+border-radius:16px;
+background:linear-gradient(90deg,#22c55e,#4ade80);
+color:white;
+font-weight:600;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.03);
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.features{
+display:flex;
+flex-direction:column;
+gap:14px;
+}
+
+.feature{
+background:rgba(255,255,255,0.07);
+padding:16px;
+border-radius:18px;
+}
+
+.feature b{
+display:block;
+margin-bottom:4px;
+}
+
+.footer{
+text-align:center;
+font-size:12px;
+opacity:.7;
+margin-top:10px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="logo">
+<div class="logo-icon">☁️</div>
+<h1>XYRIO CLOUD</h1>
+<div class="subtitle">Buat website gratis dalam hitungan detik</div>
+</div>
+
+<div class="card">
+<div class="section-title">🚀 Buat Website Baru</div>
+
+<input type="text" placeholder="Nama Website">
+
+<div class="upload">
+<input type="file" id="fileInput">
+</div>
+
+<button onclick="deploy()">⚡ Buat Website Sekarang</button>
+</div>
+
+<div class="card">
+<div class="section-title">⭐ Fitur Unggulan</div>
+
+<div class="features">
+
+<div class="feature">
+<b>⚡ Deploy Instan</b>
+Website langsung online dalam beberapa detik
+</div>
+
+<div class="feature">
+<b>🖥 Hosting Gratis</b>
+Server cepat dan stabil tanpa biaya
+</div>
+
+<div class="feature">
+<b>🔒 SSL Gratis</b>
+Website aman dengan sertifikat SSL
+</div>
+
+<div class="feature">
+<b>∞ Tanpa Batas</b>
+Bandwidth & storage unlimited
+</div>
+
+</div>
+</div>
+
+<div class="footer">
+© 2026 Xyrio Cloud. Semua hak dilindungi.
+</div>
+
+</div>
+
+<script>
+function deploy(){
+const file=document.getElementById("fileInput").files[0];
+if(!file){
+alert("Upload file website dulu");
+return;
+}
+alert("Simulasi deploy berhasil 🚀");
+}
+</script>
+
+</body>
+</html>
